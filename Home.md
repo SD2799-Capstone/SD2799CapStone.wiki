@@ -2,7 +2,7 @@ Welcome to the SD2799CapStone wiki!
 
 ## First Product Owner Sprint
 
-![Scrum Sprint One](https://transfer.sh/y8GHj/scrumone.jpg)
+![Scrum Sprint One](https://transfer.sh/9bCb9/scrumone.jpg)
 
 ## Second Production Own Sprint
 
